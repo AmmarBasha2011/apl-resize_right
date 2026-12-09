@@ -1,20 +1,20 @@
 {
-  "name": "resize_right",
-  "package": "resize-right",
-  "version": "1.0.0",
-  "title": "مكتبة resize_right — مكتبة resize_right للغة APL للغة APL",
-  "description": "مكتبة resize_right للغة APL. كلمات عربية للغة APL تلف حزمة resize_right.",
-  "entry": "resize_right_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "resize-right"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "resize_right"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-resize_right"
+ "name": "resize_right",
+ "package": "resize-right",
+ "version": "1.0.0",
+ "title": "مكتبة resize_right للغة APL",
+ "description": "مكتبة resize_right للغة APL. كلمات عربية للغة APL تلف حزمة resize_right.",
+ "entry": "resize_right_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "resize-right"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "resize_right"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-resize_right"
 }
