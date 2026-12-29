@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة resize_right للغة APL
 
 مكتبة resize_right للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `resize_right`.
